@@ -1,0 +1,14 @@
+# Secrets
+.env
+
+# Database (holds recipient addresses)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Python files made automatically
+__pycache__/
+*.pyc
+venv/
+.venv/
