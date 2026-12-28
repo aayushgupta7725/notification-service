@@ -52,8 +52,8 @@ def claim_next_row(db, max_priority):
         WHERE id = (
             SELECT id FROM outbox
             WHERE status = 'pending' AND next_attempt_at <= ?
-              AND (expires_at IS NULL OR expires_at > ? 
-              AND priority <= ?)
+              AND (expires_at IS NULL OR expires_at > ?)
+              AND priority <= ?
             ORDER BY priority, created_at
             LIMIT 1
         )
